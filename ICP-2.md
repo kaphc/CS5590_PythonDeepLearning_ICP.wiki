@@ -36,9 +36,9 @@ if __name__ == '__main__':
     print("Alternative characters in message : " + alternative_message)
 ```
 ## 3. File operation
-3.1 Read the document file using open("document name", "mode of file access")
-3.2 Used for loop to iter each of the words in the doucment using file.read().split() (this gives us the list of words in the document)
-3.3 For each of the words, we store them in key value pair and increment its value by 1 if it is already there in the map, create a new key for the word and make the value to 1 if key is not there
+3.1 Read the document file using open("document name", "mode of file access").<br>
+3.2 Used for loop to iter each of the words in the doucment using file.read().split() (this gives us the list of words in the document).<br>
+3.3 For each of the words, we store them in key value pair and increment its value by 1 if it is already there in the map, create a new key for the word and make the value to 1 if key is not there.<br>
 ```
 file = open("document", "r")
 wordcount = {}
