@@ -1,7 +1,7 @@
 ## ICP-5<br>
 ## Table of Contents<br>
-[1. Question 1]()<br>
-[2. Question 2]()<br>
+1. [Question 1](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-5#2-question-2)<br>
+2. [Question 2](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-5#1-question-1)<br>
 ## 1. Question 1<br>
 1. Import Libraries<br>
 ```
@@ -28,7 +28,7 @@ plt.xlabel('Garage_Field:Column')
 plt.ylabel('Sale_Price:Target')
 plt.show()
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-5/documentation/2.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-5/documentation/2.png)
 5. describe GarageArea<br>
 ```
 data['GarageArea'].describe()
@@ -57,4 +57,4 @@ plt.xlabel('Garage_Field:Column')
 plt.ylabel('Sale_Price:Target')
 plt.show()
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-5/documentation/5.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-5/documentation/5.png)
