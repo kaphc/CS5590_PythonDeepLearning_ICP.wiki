@@ -1,10 +1,10 @@
 ## ICP-6<br>
-## Contents<br>
-1. Import libraries and dataset<br>
-2. Replace null values with a mean value<br>
-3. Use elbow method<br>
-4. Fit KMeans clustering<br>
-5. Apply PCA on dataset<br>
+## Table of Contents<br>
+1. [Import libraries and dataset](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-6#1-import-libraries-and-dataset)<br>
+2. [Replace null values with a mean value](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-6#2-replace-null-values-with-a-mean-value)<br>
+3. [Use elbow method](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-6#3-use-elbow-method)<br>
+4. [Fit KMeans clustering](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-6#4-fit-kmeans-clustering-and-print-silhouette-score)<br>
+5. [Apply PCA on dataset](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-6#5-apply-pca-on-dataset)<br>
 ## 1. Import libraries and dataset<br>
 1. import libraries<br>
 ```
