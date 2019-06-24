@@ -22,12 +22,10 @@ warnings.filterwarnings("ignore")
 data = pd.read_csv(Path('data/CC.csv'))
 data.head(10)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/ICP-6/documentation/1.PNG)
 3. print first 10 values<br>
 ```
 data.head(10)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/tree/master/ICP-6/documentation/2.PNG)
 4. print count of labels in the target column<br>
 ```
 print(data["TENURE"].value_counts())
