@@ -25,12 +25,12 @@ data = pd.read_csv(Path('data/CC.csv'))
 ```
 data.head(10)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/1.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/1.PNG)<br>
 4. print count of labels in the target column<br>
 ```
 print(data["TENURE"].value_counts())
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/2.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/2.PNG)<br>
 ## 2. Replace null values with a mean value<br>
 1. count number of null values<br>
 ```
@@ -39,7 +39,7 @@ nulls.columns  = ['Null Count']
 nulls.index.name  = 'Feature'
 print(nulls)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/3.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/3.PNG)<br>
 2. replace null values with mean value<br>
 ```
 data.loc[(data['MINIMUM_PAYMENTS'].isnull()==True),'MINIMUM_PAYMENTS']=data['MINIMUM_PAYMENTS'].mean()
@@ -52,7 +52,7 @@ nulls.columns  = ['Null Count']
 nulls.index.name  = 'Feature'
 print(nulls)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/4.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/4.PNG)<br>
 ## 3. Use elbow method<br>
 1. Use the elbow method to find a good number of clusters with the KMeans algorithm<br>
 ```
@@ -68,7 +68,7 @@ plt.xlabel('Number of Clusters')
 plt.ylabel('Wcss')
 plt.show()
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/5.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/5.PNG)<br>
 ## 4. Fit KMeans clustering and print Silhouette Score<br>
 ```
 km = KMeans(n_clusters=3)
@@ -78,7 +78,7 @@ from sklearn import metrics
 score = metrics.silhouette_score(x, y_cluster_kmeans)
 print(score)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/6.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/6.PNG)<br>
 ## 5. Apply PCA on dataset<br>
 ```
 from sklearn.preprocessing import StandardScaler
@@ -92,7 +92,7 @@ df2 = pd.DataFrame(data=x_pca)
 finaldf = pd.concat([df2,data[['TENURE']]],axis=1)
 print(finaldf)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/7.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/7.PNG)<br>
 ## 6. Silhouette Score after applying PCA<br>
 ```
 km = KMeans(n_clusters=3)
@@ -102,4 +102,4 @@ from sklearn import metrics
 score = metrics.silhouette_score(x_pca, y_cluster_kmeans)
 print(score)
 ```
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/8.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-6/documentation/8.PNG)<br>
