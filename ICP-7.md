@@ -101,6 +101,7 @@ f. Named entity recognition (NER)is probably the first step towards information 
         if sent_token_count < 2:
             print(ne_chunk(pos_tag(word_tokenize(sent_token))))
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-7/documentation/5.PNG)<br>
 ## 4. Change the classifier in the given code to<br>
 a. KNeighborsClassifierand see how accuracy changes.<br>
 ![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-7/documentation/1.PNG)<br>
