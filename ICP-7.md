@@ -1,7 +1,7 @@
 ## ICP-7<br>
 ## Table of Contents<br>
 1. [Extract the following web URL text using BeautifulSoup](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-7#1-extract-the-following-web-url-text-using-beautifulsoup)<br>
-2. Save it in input.txt<br>
+2. [Save it in input.txt.](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-7#2-save-it-in-inputtxt)<br>
 3. [Apply the following on the text and show output.](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-7#3-apply-the-following-on-the-text-and-show-output)<br>
 a.  Tokenization<br>
 b. POS<br>
