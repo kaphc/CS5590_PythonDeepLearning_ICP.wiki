@@ -107,11 +107,21 @@ a. KNeighborsClassifierand see how accuracy changes.<br>
 knn = KNeighborsClassifier(n_neighbors=2)
 knn.fit(X_train_tfdif, train_data.target)
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-7/documentation/1.PNG)
 b. Change the tfidf vectorizer to use bigram and see how the accuracy changes.
 ```
 tfidf_Vect = TfidfVectorizer(ngram_range=(1, 2))
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-7/documentation/2.PNG)
 c. Put argument stop_words='english'and see how accuracy changes.
 ```
 tfidf_Vect = TfidfVectorizer(stop_words='english')
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-7/documentation/3.PNG)
+d. Put argument stop_words='english'and TfidfVectorizer.
+```
+tfidf_Vect = TfidfVectorizer(ngram_range=(1, 2), stop_words='english')
+```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/ICP-7/documentation/4.PNG)
+
+
