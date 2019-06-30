@@ -1,15 +1,15 @@
 ## ICP-7<br>
 ## Table of Contents<br>
-1. Extract the following web URL text using BeautifulSoup<br>
+1. [Extract the following web URL text using BeautifulSoup](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-7#1-extract-the-following-web-url-text-using-beautifulsoup)<br>
 2. Save it in input.txt<br>
-3. Apply the following on the text and show output:<br>
+3. [Apply the following on the text and show output.](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-7#3-apply-the-following-on-the-text-and-show-output)<br>
 a.  Tokenization<br>
 b. POS<br>
 c. Stemming<br>
 d. Lemmatization<br>
 e. Trigram<br>
 f. Named Entity Recognition<br>
-4. Change the classifier in the given code to<br>
+4. [Change the classifier in the given code to](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/wiki/ICP-7#4-change-the-classifier-in-the-given-code-to)<br>
 a.  KNeighborsClassifier and see how accuracy changes<br>
 b. change the tfidf vectorizer to use bigram and see how the accuracy changes    
 TfidfVectorizer(ngram_range=(1,2))<br>
