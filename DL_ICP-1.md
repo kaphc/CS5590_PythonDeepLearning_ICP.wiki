@@ -38,7 +38,7 @@ print(my_first_nn.summary())
 print(my_first_nn.evaluate(X_test, Y_test, verbose=0))
 ```
 OUTPUT:<br>
-![]()
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-1/question-1.PNG)
 ## 2. Change the data source to Breast Cancer dataset * available in the source folder and make the required changes.<br>
 1. import csv file using read_csv from pandas library.<br>
 ```
@@ -76,4 +76,4 @@ print("The loss is: ", loss)
 print("The accuracy is: ", ac)
 ```
 OUTPUT<br>
-![]()
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-1/question-2.PNG)
