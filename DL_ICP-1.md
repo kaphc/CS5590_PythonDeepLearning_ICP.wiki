@@ -1,0 +1,42 @@
+## Deep Learning - ICP-1
+## 1. Add more Dense layer to the existing code and check how the accuracy change.<br>
+1. import dataset using read_csv from pandas library.<br>
+```
+import pandas as pd
+
+diabetes_dataset = pd.read_csv("diabetes.csv", header=None).values
+```
+2. split data into X_train, X_test, Y_train, Y_test by 75% as train size and 25% as test size.<br>
+```
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, Y_train, Y_test = train_test_split(diabetes_dataset[:, 0:8], diabetes_dataset[:, 8], test_size=0.25,
+                                                    random_state=87)
+```
+3. create sequential model.<br>
+```
+my_first_nn = Sequential()
+```
+4. add relu dense layer.<br>
+```
+my_first_nn.add(Dense(40, input_dim=8, activation='relu'))
+my_first_nn.add(Dense(40, input_dim=8, activation='relu'))
+my_first_nn.add(Dense(40, input_dim=8, activation='relu'))
+my_first_nn.add(Dense(40, input_dim=8, activation='relu'))
+```
+5. add sigmoid dense layer.<br>
+```
+my_first_nn.add(Dense(1, input_dim=8, activation='sigmoid'))
+```
+6. fit model on the dataset.<br>
+```
+my_first_nn_fitted = my_first_nn.fit(X_train, Y_train, epochs=100, verbose=0, initial_epoch=0)
+```
+7. print summary and accuracy.<br>
+```
+print(my_first_nn.summary())
+print(my_first_nn.evaluate(X_test, Y_test, verbose=0))
+```
+OUTPUT:<br>
+![]()
+## 2. Change the data source to Breast Cancer dataset * available in the source folder and make the required changes.<br>
