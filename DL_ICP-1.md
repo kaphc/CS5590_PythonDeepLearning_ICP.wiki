@@ -55,7 +55,7 @@ X_train, X_test, Y_train, Y_test = train_test_split(x, y, test_size=0.25, random
 4. create sequential model.<br>
 ```
 my_first_nn = Sequential() 
-```                                  ```
+```                                 
 5. add relu layer.<br>
 ```
 my_first_nn.add(Dense(30, input_dim=29, activation='relu'))  # hidden layer
