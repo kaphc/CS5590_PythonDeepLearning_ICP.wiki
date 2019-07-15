@@ -6,4 +6,6 @@ from
 sklearn.datasets import fetch_20newsgroups
 newsgroups_train = fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 ## OUTPUT
-
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-3/1.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-3/2.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-3/3.PNG)
