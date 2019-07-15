@@ -84,7 +84,7 @@ print("The prediction of the 10th in the test dataset is: ", predict_test)
 print("Evaluation result on Test Data : Loss = {}, accuracy = {}".format(test_loss, test_acc))
 ```
 #### OUTPUT
-![]()
-![]()
-![]()
-![]()
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-2/1.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-2/2.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-2/3.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-2/4.PNG)
