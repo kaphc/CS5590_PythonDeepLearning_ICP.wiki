@@ -37,8 +37,64 @@ num_classes = y_test.shape[1]
 model = Sequential()
 ```
 ### 6. Question 1
+#### 6.1 Convolutional input layer, 32 feature maps with a size of 3×3 and a rectifier activation function. Dropout layer at 20%.
+```
+model.add(Conv2D(32, (3, 3), input_shape=(3, 32, 32), padding='same', activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+```
+#### 6.2 Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function. Max Pool layer with size 2×2.
+```
+model.add(Conv2D(32, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+```
+#### 6.3 Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function. Dropout layer at 20%.
+```
+model.add(Conv2D(64, (3, 3), padding='same', activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+```
+#### 6.4 Convolutional layer, 64 feature maps with a size of 3×3 and a rectifier activation function. Max Pool layer with size 2×2.
+```
+model.add(Conv2D(64, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+```
+#### 6.5 Convolutional layer, 128feature maps with a size of 3×3 and a rectifier activation function. Dropout layer at 20%.
+```
+model.add(Conv2D(128, (3, 3), padding='same', activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+```
+#### 6.6 Convolutional layer,128 feature maps with a size of 3×3 and a rectifier activation function. Max Pool layer with size 2×2.
+```
+model.add(Conv2D(128, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
+model.add(MaxPooling2D(pool_size=(2, 2)))
+```
+#### 6.7 Flatten layer.
+```
+model.add(Flatten())
+```
+#### 6.8 Dropout layer at 20%.
+```
+model.add(Dropout(0.2))
+```
+#### 6.9 Fully connected layer with 1024units and a rectifier activation function. Dropout layer at 20%.
+```
+model.add(Dense(1024, activation='relu', kernel_constraint=maxnorm(3)))
+model.add(Dropout(0.2))
+```
+#### 6.10 Fully connected layer with 512units and a rectifier activation function.
+```
+model.add(Dense(512, activation='relu', kernel_constraint=maxnorm(3)))
+
+```
+#### 6.11 Dropoutlayer at 20%.
+```
+model.add(Dropout(0.2))
+```
+#### 6.12 Fully connected output layer with 10 units and a softmax activation function
+```
+model.add(Dense(num_classes, activation='softmax'))
+```
 ### 7. Question 2 & 3<br>
-Visualize the graphand losswith TensorBoard3. predict the first 4 image of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
+Visualize the graph and loss with TensorBoard3. predict the first 4 images of the test data. Then, print the actual label for those 4 images (label means the probability associated with them) to check if the model predicted correctly or not.
 ```
 epochs = 4
 lrate = 0.01
