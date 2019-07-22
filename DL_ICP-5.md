@@ -36,7 +36,7 @@ print("tokenizer.texts_to_sequences", X)
 X = pad_sequences(X, maxlen=28)
 print("\n pad_sequences \n", X)
 ```
-#### 1.4 Change the target variable to categorical.
+#### 1.4 Change the target variable to categorical using [labelencoder](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html).
 ```
 labelencoder = LabelEncoder()
 integer_encoded = labelencoder.fit_transform(data['sentiment'])
@@ -48,7 +48,7 @@ X_train, X_test, Y_train, Y_test = train_test_split(X, y, test_size=0.25, random
 print(X_train.shape, Y_train.shape)
 print(X_test.shape, Y_test.shape)
 ```
-#### 1.6 Define the model.
+#### 1.6 Define the [sequential](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html) model.
 ```
 model = Sequential()
 model.add(Embedding(max_features, embed_dim, input_length=X.shape[1]))
@@ -88,13 +88,13 @@ print(numpy.where(max(output[0])), ":", (max(output[0])))
 print(numpy.argmax(output))
 print(model.summary())
 ```
-### 2. Apply GridSearchCV on the source code provided in the class.
+### 2. Apply [GridSearchCV](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) on the source code provided in the class.
 ```
 grid = GridSearchCV(estimator=model, param_grid=param_grid, n_jobs=1)
 grid_result = grid.fit(X_train, Y_train)
 print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 ```
-### 3. Apply the code on spamdata set availablein thesourcecode (text classification on the spam.csvdata set)
+### 3. Apply the code on spam data set availablein thesourcecode (text classification on the spam.csv data set)
 ```
 score, acc = model.evaluate(X_test, Y_test, verbose=2, batch_size=batch_size)
 print(model.metrics_names[0], ":", score)
