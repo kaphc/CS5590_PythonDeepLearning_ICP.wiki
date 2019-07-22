@@ -115,6 +115,6 @@ scores = model.evaluate(X_test, y_test, verbose=0)
 print("Accuracy: %.2f%%" % (scores[1]*100))
 ```
 ## OUTPUT
-!()[https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-4/1.PNG]
-!()[https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-4/3.PNG]
-!()[https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-4/2.PNG]
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-4/1.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-4/3.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-4/2.PNG)
