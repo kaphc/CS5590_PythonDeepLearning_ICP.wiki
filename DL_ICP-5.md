@@ -88,16 +88,22 @@ print(numpy.where(max(output[0])), ":", (max(output[0])))
 print(numpy.argmax(output))
 print(model.summary())
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-5/1a.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-5/1b.PNG)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-5/1c.PNG)
 ### 2. Apply [GridSearchCV](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) on the source code provided in the class.
 ```
 grid = GridSearchCV(estimator=model, param_grid=param_grid, n_jobs=1)
 grid_result = grid.fit(X_train, Y_train)
 print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-5/2a.PNG)
 ### 3. Apply the code on spam data set availablein thesourcecode (text classification on the spam.csv data set)
 ```
 score, acc = model.evaluate(X_test, Y_test, verbose=2, batch_size=batch_size)
 print(model.metrics_names[0], ":", score)
 print(model.metrics_names[1], ":", acc)
 ```
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-5/3.PNG)
+
 
