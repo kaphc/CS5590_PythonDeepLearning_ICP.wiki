@@ -32,7 +32,7 @@ y_train = np_utils.to_categorical(y_train)
 y_test = np_utils.to_categorical(y_test)
 num_classes = y_test.shape[1]
 ```
-### 5. Train the model.
+### 5. Train the [sequential](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.LabelEncoder.html) model.
 ```
 model = Sequential()
 ```
