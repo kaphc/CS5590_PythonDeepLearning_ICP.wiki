@@ -88,3 +88,16 @@ print(numpy.where(max(output[0])), ":", (max(output[0])))
 print(numpy.argmax(output))
 print(model.summary())
 ```
+### 2. Apply GridSearchCV on the source code provided in the class.
+```
+grid = GridSearchCV(estimator=model, param_grid=param_grid, n_jobs=1)
+grid_result = grid.fit(X_train, Y_train)
+print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
+```
+### 3. Apply the code on spamdata set availablein thesourcecode (text classification on the spam.csvdata set)
+```
+score, acc = model.evaluate(X_test, Y_test, verbose=2, batch_size=batch_size)
+print(model.metrics_names[0], ":", score)
+print(model.metrics_names[1], ":", acc)
+```
+
