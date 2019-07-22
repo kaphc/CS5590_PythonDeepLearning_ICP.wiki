@@ -15,7 +15,7 @@ from keras.utils import np_utils
 from keras import backend as K
 from keras.callbacks import TensorBoard
 ```
-### 2. Load (cidfar dataset)[https://www.kaggle.com/c/cifar-10].
+### 2. Load [cidfar dataset](https://www.kaggle.com/c/cifar-10).
 ```
 (X_train, y_train), (X_test, y_test) = cifar10.load_data()
 ```
@@ -26,7 +26,7 @@ X_test = X_test.astype('float32')
 X_train = X_train / 255.0
 X_test = X_test / 255.0
 ```
-### 4. Use to_categorical function from (np_utils)[https://www.tensorflow.org/api_docs/python/tf/keras/utils/to_categorical] for making it into categorical value.
+### 4. Use to_categorical function from [np_utils](https://www.tensorflow.org/api_docs/python/tf/keras/utils/to_categorical) for making it into categorical value.
 ```
 y_train = np_utils.to_categorical(y_train)
 y_test = np_utils.to_categorical(y_test)
@@ -37,12 +37,12 @@ num_classes = y_test.shape[1]
 model = Sequential()
 ```
 ### 6. Question 1
-#### 6.1 Convolutional input layer, 32 feature maps with a size of 3×3 and a rectifier activation function. Dropout layer at 20%.
+#### 6.1 Convolutional input layer, 32 feature maps with a size of 3×3 and a [rectifier activation function](https://www.kaggle.com/dansbecker/rectified-linear-units-relu-in-deep-learning). [Dropout layer](https://medium.com/@amarbudhiraja/https-medium-com-amarbudhiraja-learning-less-to-learn-better-dropout-in-deep-machine-learning-74334da4bfc5) at 20%.
 ```
 model.add(Conv2D(32, (3, 3), input_shape=(3, 32, 32), padding='same', activation='relu', kernel_constraint=maxnorm(3)))
 model.add(Dropout(0.2))
 ```
-#### 6.2 Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function. Max Pool layer with size 2×2.
+#### 6.2 Convolutional layer, 32 feature maps with a size of 3×3 and a rectifier activation function. [Max Pool](https://computersciencewiki.org/index.php/Max-pooling_/_Pooling) layer with size 2×2.
 ```
 model.add(Conv2D(32, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
 model.add(MaxPooling2D(pool_size=(2, 2)))
@@ -57,7 +57,7 @@ model.add(Dropout(0.2))
 model.add(Conv2D(64, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
 model.add(MaxPooling2D(pool_size=(2, 2)))
 ```
-#### 6.5 Convolutional layer, 128feature maps with a size of 3×3 and a rectifier activation function. Dropout layer at 20%.
+#### 6.5 Convolutional layer, 128 feature maps with a size of 3×3 and a rectifier activation function. Dropout layer at 20%.
 ```
 model.add(Conv2D(128, (3, 3), padding='same', activation='relu', kernel_constraint=maxnorm(3)))
 model.add(Dropout(0.2))
@@ -67,7 +67,7 @@ model.add(Dropout(0.2))
 model.add(Conv2D(128, (3, 3), activation='relu', padding='same', kernel_constraint=maxnorm(3)))
 model.add(MaxPooling2D(pool_size=(2, 2)))
 ```
-#### 6.7 Flatten layer.
+#### 6.7 [Flatten layer](https://www.superdatascience.com/blogs/convolutional-neural-networks-cnn-step-3-flattening).
 ```
 model.add(Flatten())
 ```
@@ -75,12 +75,12 @@ model.add(Flatten())
 ```
 model.add(Dropout(0.2))
 ```
-#### 6.9 Fully connected layer with 1024units and a rectifier activation function. Dropout layer at 20%.
+#### 6.9 Fully connected layer with 1024 units and a rectifier activation function. Dropout layer at 20%.
 ```
 model.add(Dense(1024, activation='relu', kernel_constraint=maxnorm(3)))
 model.add(Dropout(0.2))
 ```
-#### 6.10 Fully connected layer with 512units and a rectifier activation function.
+#### 6.10 [Fully connected layer](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/fc_layer.html) with 512 units and a rectifier activation function.
 ```
 model.add(Dense(512, activation='relu', kernel_constraint=maxnorm(3)))
 
