@@ -60,9 +60,10 @@ hist = autoencoder.fit(x_train, x_train,
 ```
 prediction = autoencoder.predict(x_test)
 ```
+### 9. plot the test data<br>
+```
 plt.imshow(x_test[0].reshape(28, 28))
 plt.show()
 plt.imshow(prediction[0].reshape(28, 28))
 plt.show()
 ```
-### 9. plot the test data<br>
