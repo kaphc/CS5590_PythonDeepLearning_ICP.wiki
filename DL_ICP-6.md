@@ -68,14 +68,18 @@ plt.imshow(prediction[0].reshape(28, 28))
 plt.show()
 ```
 ![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o1.PNG)
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o2.PNG)
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o3.png)
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o4.png)
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o2.PNG)<br>
+test image:<br>
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o3.png)<br>
+predicted image:<br>
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q1_o4.png)<br>
 ## Question - 1 OUTPUT
 ![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q2_o1.PNG)
 ![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q2_o3.PNG)
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q2_o4.png)
-![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q2_o5.png)
+test image:<br>
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q2_o4.png)<br>
+predicted image:<br>
+![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q2_o5.png)<br>
 ## Question - 2 OUTPUT
 ![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q3_o1.png)
 ![](https://github.com/kaphc/CS5590_PythonDeepLearning_ICP/blob/master/DL_ICP-6/documentation/q3_o2.PNG)
